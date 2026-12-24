@@ -1,0 +1,10 @@
+0 one edge written twice
+0 Name: 16-duplicate-line.dat
+0 Author: Tessera
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0
+
+0 BFC CERTIFY CCW
+
+2 24 0 0 0 20 0 0
+2 24 20 0 0 0 0 0

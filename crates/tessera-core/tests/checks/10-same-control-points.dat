@@ -1,0 +1,9 @@
+0 a conditional line with one control point written twice
+0 Name: 10-same-control-points.dat
+0 Author: Tessera
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0
+
+0 BFC CERTIFY CCW
+
+5 24 0 0 0 20 0 0 0 0 10 0 0 10

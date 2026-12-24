@@ -1,0 +1,8 @@
+Tessera Core
+Copyright 2026 Tessera
+https://github.com/tessera-bricks/tessera-core
+
+Portions of the part editor (src/primgen.rs, and the tools of src/partedit/ops/ as they are
+ported) are derived from LDPartEditor, Copyright (c) 2012 - this year, Nils Schmidt, MIT licence
+(https://github.com/nilsschmidt1337/ldparteditor); its test fixtures are in tests/ldpe/ with
+their licence. The primitive generator itself follows Mike's PrimGen2 as reverse engineered there.

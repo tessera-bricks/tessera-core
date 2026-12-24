@@ -1,0 +1,10 @@
+0 two surfaces of one plane over one another
+0 Name: 19-overlapping-surfaces.dat
+0 Author: Tessera
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0
+
+0 BFC CERTIFY CCW
+
+4 16 0 0 0 20 0 0 20 0 20 0 0 20
+3 16 5 0 5 15 0 5 5 0 15

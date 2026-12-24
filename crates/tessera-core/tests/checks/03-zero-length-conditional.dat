@@ -1,0 +1,9 @@
+0 a conditional line with its two ends together
+0 Name: 03-zero-length-conditional.dat
+0 Author: Tessera
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0
+
+0 BFC CERTIFY CCW
+
+5 24 0 0 0 0 0 0 0 0 10 0 0 -10

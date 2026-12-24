@@ -1,0 +1,9 @@
+0 a sub-file with a matrix of no volume
+0 Name: 11-flat-subfile.dat
+0 Author: Tessera
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0
+
+0 BFC CERTIFY CCW
+
+1 16 0 0 0 1 0 0 0 0 0 0 0 1 stud.dat

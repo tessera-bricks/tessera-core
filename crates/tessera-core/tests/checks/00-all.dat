@@ -1,0 +1,71 @@
+0 every problem of geometry at once
+0 Name: 00-all.dat
+0 Author: Tessera
+0 !LDRAW_ORG Unofficial_Part
+0 !LICENSE Licensed under CC BY 4.0
+
+0 BFC CERTIFY CCW
+
+
+0 // 01-unreadable-line
+3 16 0 0 0 20 0 0 0 0
+
+0 // 02-zero-length-line
+2 24 140 0 0 140 0 0
+
+0 // 03-zero-length-conditional
+5 24 280 0 0 280 0 0 280 0 10 280 0 -10
+
+0 // 04-degenerate-triangle
+3 16 420 0 0 430 0 0 440 0 0
+
+0 // 05-degenerate-quad
+4 16 560 0 0 560 0 0 580 0 20 560 0 20
+
+0 // 06-concave-quad
+4 16 0 0 60 20 0 60 6 0 66 0 0 80
+
+0 // 07-non-planar-quad
+4 16 140 0 60 160 0 60 160 -6 80 140 0 80
+
+0 // 08-aligned-corners
+3 16 280 0 60 380 0 60 330 0 60.02
+
+0 // 09-edge-colour
+3 24 420 0 60 440 0 60 420 0 80
+
+0 // 10-same-control-points
+5 24 560 0 60 580 0 60 560 0 70 560 0 70
+
+0 // 11-flat-subfile
+1 16 0 0 120 1 0 0 0 0 0 0 0 1 stud.dat
+
+0 // 12-missing-subfile
+1 16 140 0 120 1 0 0 0 1 0 0 0 1 tessera-absent.dat
+
+0 // 13-renamed-subfile
+1 16 280 0 120 1 0 0 0 1 0 0 0 1 4073.dat
+
+0 // 14-recursive-part
+1 16 420 0 120 1 0 0 0 1 0 0 0 1 00-all.dat
+
+0 // 15-t-junction
+3 16 560 0 120 600 0 120 580 0 135
+3 16 560 0 120 580 0 120 570 0 105
+3 16 580 0 120 600 0 120 590 0 105
+
+0 // 16-duplicate-line
+2 24 0 0 180 20 0 180
+2 24 20 0 180 0 0 180
+
+0 // 17-duplicate-surface
+3 16 140 0 180 160 0 180 140 0 200
+3 16 160 0 180 140 0 200 140 0 180
+
+0 // 18-duplicate-subfile
+1 16 280 0 180 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 280 0 180 1 0 0 0 1 0 0 0 1 stud.dat
+
+0 // 19-overlapping-surfaces
+4 16 420 0 180 440 0 180 440 0 200 420 0 200
+3 16 425 0 185 435 0 185 425 0 195
